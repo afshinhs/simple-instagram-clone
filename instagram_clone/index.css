@@ -1,0 +1,79 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 375px;
+}
+
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 10px 20px;
+    text-align: left;
+}
+
+.header-img {
+    height: 67px;
+    width: 127px
+}   
+
+.user-info {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.profile-pic {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.user-text {
+    margin: 0;
+    padding: 0;
+
+}
+
+.user-name {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.location {
+    margin-top: 0;
+    font-size: 12px;
+}
+
+.post-img {
+    width: 375px;
+    height: 375px;
+}
+
+#icon-heart, #icon-comment, #icon-dm {
+    width: 24px;
+    height: 24px;
+    margin: 10px 5px;
+}
+
+#icon-heart:hover, #icon-comment:hover, #icon-dm:hover {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.likes, .caption {
+    padding: 0 10px;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.likes {
+    font-weight: bold;
+}
+
+.closing {
+    border-bottom: 2px solid #dbdbdb;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
